@@ -1,0 +1,209 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+body{
+    background-color:black;
+    background-image: url(./img/fondo.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 100vh;
+    margin: 0;
+
+}
+html{
+    scroll-behavior: smooth;
+}
+pre{
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    margin: 30px;
+    border-radius: 0px 8px 8px 0px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    border-left: 30px solid #3572A5;
+    line-height: 1.5;
+    font-family: 'Consolas', 'Monaco', monospace;
+}
+code{
+    font-size: 14px;   
+}
+strong{
+    color: #001b7d;
+}
+h1{
+    font-size: 40px;
+    font-family: "Orbitron", sans-serif;
+}
+
+h2{
+    font-family: "Orbitron", sans-serif;
+    font-size: 27px;
+    color: #a18705;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+p{
+    font-size: 20px;
+    color: #1A1A1A;
+}
+nav{
+    background-color: black;
+    padding: 15px;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    list-style: none;
+}
+li{
+    font-size: 19px;
+    text-decoration: none; 
+    padding: 7px;
+}
+li:hover{
+    background-color: #aa8b01;
+    border-radius: 20px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+h3{
+    text-align: center;
+     font-family: "Orbitron", sans-serif;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+footer{
+    background: linear-gradient(rgb(0, 0, 0),rgb(255, 196, 0));
+    text-align: center;
+    color: white;
+    padding: 20px;
+    border-bottom-left-radius: 36px;
+    border-bottom-right-radius: 36px;
+}
+.hr-biografy{
+    border: none;
+    border-top: 5px solid black;
+    width: 416px;
+}
+.sub{
+    color: white;
+    margin-top: 20px;
+}
+.biografy{
+    display: flex;
+    flex-direction: row;
+}
+.row-list{
+    display: flex;
+    flex-direction: row;
+    
+}
+.column-list{
+    display: flex;
+    flex-direction: column;
+    margin: 45px;
+    transition:transform 0.3s ease;
+}
+.column-list:hover{
+    transform: scale(1.3);
+}
+.column-list-top{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    transition:transform 0.3s ease;
+}
+.column-list-top:hover{
+    transform: scale(1.3);
+}
+.div-biografy{
+    margin-right: 35px;
+}
+.logo{
+    border-radius: 50%;
+    border-style: solid;
+    border-color: black;  
+}
+.ap{
+    font-size: 40px;
+    font-family: "Orbitron", sans-serif;
+    color: #001b7d;
+}
+.ap2{
+     font-family: "Orbitron", sans-serif;
+    color: #001b7d;
+}
+.text-contact{
+    margin-top: 3px;
+    margin-left: 6px;
+}
+#div-bografy{
+    margin-left: 20px;
+    margin-bottom: 20px;
+    border: 5px black;
+    border-style: solid;
+    width: 2000px;
+    padding-left: 5px;
+    box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.35);
+
+}
+
+#contact-div{
+    display: flex;
+    flex-direction: row;
+    gap: 55px;
+}
+.logo-contact-div{
+    display: flex;
+    flex-direction: row;
+    margin-top: 10px;
+}
+.name{
+    margin-top: -30px;
+    text-align: center;
+    border-left: 5px solid #001b7d;
+    border-right: 5px solid #001b7d;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.h2-name{
+    color: black;
+}
+.circulo{
+    background-color: black;
+    height: 30px;
+    width: 30px;
+    margin-left: 60px;
+    border-radius: 50%;
+    margin-top: 20px;
+}
+#head{
+    background: linear-gradient(rgb(255, 196, 0), rgb(0, 0, 0));
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+#main-container{
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color:#F5F5F5;
+    border: 5px #B0B0B0;
+    border-style: solid;
+    border-bottom-left-radius:40px ;
+    border-bottom-right-radius:40px ;
+    box-shadow: 0px 0px 40px rgba(2, 74, 90, 0.35);
+    margin-top: 20px;
+    margin-bottom: 60px;
+}
+
+#elemnts-main-container{
+    margin: 40px;
+}
